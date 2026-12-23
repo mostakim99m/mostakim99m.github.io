@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apps by Mostakim Alam</title>
+<meta name="description" content="Free apps for Windows, Android and the web by Mostakim Alam: FaceGuard, RDP Locker, Photo Viewer, StayOut, Kutir, Hibernator and more.">
+<meta property="og:title" content="Apps by Mostakim Alam">
+<meta property="og:description" content="Free apps for Windows, Android and the web.">
+<meta name="theme-color" content="#0B3B2C">
+<link rel="icon" href="icons/kutir.png">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: "Bricolage Grotesque"; src: url(fonts/bricolage.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans"; src: url(fonts/plex-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans"; src: url(fonts/plex-500.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans"; src: url(fonts/plex-600.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+:root {
+  --paper: #F5F7F6;
+  --ink: #10211B;
+  --muted: #53635C;
+  --line: #D9E1DD;
+  --desk: #0B3B2C;
+  --desk-2: #124C3A;
+  --green: #006A4E;
+  --mint: #A8E6C9;
+  --stage: #E6ECE9;
+  --display: "Bricolage Grotesque", system-ui, sans-serif;
+  --body: "IBM Plex Sans", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 400 16px/1.6 var(--body); -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 6px; }
+.wrap { width: min(1160px, 100% - 40px); margin-inline: auto; }
+
+/* Hero: the whole catalogue as a desktop of icons */
+.hero { background: var(--desk); color: #EAF4EF; padding: 28px 0 56px; }
+.top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 56px; }
+.brand { font: 700 18px/1 var(--display); text-decoration: none; letter-spacing: -0.01em; }
+.top nav { display: flex; gap: 22px; font-size: 15px; }
+.top nav a { text-decoration: none; color: #BFD8CC; }
+.top nav a:hover { color: #fff; }
+.hero-grid { display: grid; grid-template-columns: 5fr 6fr; gap: 56px; align-items: center; }
+h1 {
+  font: 800 clamp(44px, 6.4vw, 84px)/0.95 var(--display);
+  letter-spacing: -0.022em; margin: 0 0 24px; font-variation-settings: "opsz" 96;
+}
+.lede { font-size: 19px; line-height: 1.55; color: #C6DDD2; max-width: 30em; margin: 0 0 28px; }
+.counts { display: flex; gap: 28px; margin: 0; padding: 0; list-style: none; color: #C6DDD2; font-size: 15px; }
+.counts b { display: block; font: 700 30px/1.1 var(--display); color: #fff; }
+.desk {
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px 10px;
+  background: var(--desk-2); border-radius: 28px; padding: 28px 22px;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.06);
+}
+.desk a { display: flex; flex-direction: column; align-items: center; gap: 8px; text-decoration: none; border-radius: 14px; padding: 4px 2px; }
+.desk img { width: 64px; height: 64px; border-radius: 15px; transition: transform .15s ease; }
+.desk a:hover img { transform: translateY(-3px); }
+.desk span { font-size: 12.5px; line-height: 1.2; color: #D5E7DE; text-align: center; }
+
+/* Filter */
+.bar { position: sticky; top: 0; z-index: 5; background: rgba(245,247,246,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.bar .wrap { display: flex; align-items: center; gap: 8px; padding: 12px 0; overflow-x: auto; }
+.bar button {
+  font: 500 15px/1 var(--body); color: var(--ink); background: transparent; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 999px; padding: 10px 16px; white-space: nowrap;
+}
+.bar button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.bar button small { color: inherit; opacity: .6; margin-left: 4px; font-size: 13px; }
+
+/* Catalogue */
+.list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; padding: 40px 0 72px; }
+.app { background: #fff; border: 1px solid var(--line); border-radius: 22px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 90px; }
+.app.flash { box-shadow: 0 0 0 3px var(--green); transition: box-shadow .3s; }
+.stage { aspect-ratio: 16 / 10; background: var(--stage); padding: 22px; overflow: hidden; }
+.stage img { display: block; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 10px 18px rgba(16,33,27,.22)); }
+.body { padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 14px; flex: 1; }
+.head { display: flex; align-items: center; gap: 14px; }
+.head img { width: 48px; height: 48px; border-radius: 12px; }
+h2 { font: 700 26px/1.1 var(--display); letter-spacing: -0.02em; margin: 0; }
+.kinds { color: var(--muted); font-size: 14px; margin-top: 3px; }
+.body p { margin: 0; color: #2E3E37; max-width: 38em; }
+.get { margin-top: auto; display: flex; flex-direction: column; gap: 10px; border-top: 1px solid var(--line); padding-top: 16px; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.row .label { width: 100%; font-size: 13.5px; color: var(--muted); }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; font: 600 14.5px/1 var(--body);
+  text-decoration: none; border-radius: 10px; padding: 11px 15px; border: 1px solid var(--line); color: var(--ink);
+}
+.btn:hover { border-color: var(--ink); }
+.btn.main { background: var(--green); border-color: var(--green); color: #fff; }
+.btn.main:hover { background: #00573F; }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.soon { font-size: 14px; color: var(--muted); }
+
+footer { background: var(--desk); color: #C6DDD2; padding: 40px 0; font-size: 15px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+footer a { color: #fff; }
+
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+  .list { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .top { margin-bottom: 36px; }
+  .desk { grid-template-columns: repeat(4, 1fr); padding: 20px 12px; gap: 16px 6px; }
+  .desk img { width: 54px; height: 54px; border-radius: 13px; }
+  .body { padding: 18px 18px 20px; }
+  .counts { gap: 20px; }
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="./">Mostakim Alam</a>
+      <nav><a href="#apps">Apps</a><a href="https://github.com/mostakim99m">GitHub</a></nav>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1>Small apps for everyday problems.</h1>
+        <p class="lede">I build free tools for Windows, Android and the web: a lock that knows your face, a volume control for broken buttons, a phone that keeps you off Reels. Pick one below and download it from GitHub.</p>
+        <ul class="counts" id="counts"></ul>
+      </div>
+      <nav class="desk" id="desk" aria-label="All apps"></nav>
+    </div>
+  </div>
+</header>
+
+<div class="bar" id="apps">
+  <div class="wrap" role="group" aria-label="Show apps for" id="filters"></div>
+</div>
+
+<main class="wrap list" id="list"></main>
+
+<footer>
+  <div class="wrap">
+    <span>Made by Mostakim Alam in Bangladesh.</span>
+    <span>Source code and releases on <a href="https://github.com/mostakim99m">GitHub</a>.</span>
+  </div>
+</footer>
+
+<script>
+const KINDS = { windows: "Windows", android: "Android", web: "Web" };
+const ICON = {
+  down: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',
+  open: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
+  code: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg>',
+};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function links(p) {
+  if (!p.public) return `<span class="soon">${KINDS[p.kind]} version coming soon</span>`;
+  const b = [];
+  if (p.kind === "web") b.push(`<a class="btn main" href="${esc(p.url)}">${ICON.open}Open web app</a>`);
+  if (p.installer) b.push(`<a class="btn main" href="${esc(p.installer)}">${ICON.down}Download installer</a>`);
+  if (p.portable) b.push(`<a class="btn" href="${esc(p.portable)}">${ICON.down}Portable zip</a>`);
+  if (p.apk) b.push(`<a class="btn main" href="${esc(p.apk)}">${ICON.down}Download APK</a>`);
+  if (!b.length && p.release) b.push(`<a class="btn main" href="${esc(p.release)}">${ICON.down}Download</a>`);
+  b.push(`<a class="btn" href="${esc(p.source)}">${ICON.code}Source</a>`);
+  return b.join("");
+}
+
+function label(p) {
+  if (p.kind === "web") return "Web, works in any browser";
+  if (p.kind === "android") return "Android 8.0 or newer" + (p.version ? `, version ${p.version}` : "");
+  return "Windows 10 and 11" + (p.version ? `, version ${p.version}` : "");
+}
+
+function render(data) {
+  const apps = data.apps;
+  const n = k => apps.filter(a => a.platforms.some(p => p.kind === k)).length;
+  document.getElementById("counts").innerHTML =
+    `<li><b>${apps.length}</b>apps</li><li><b>${n("windows")}</b>for Windows</li><li><b>${n("android")}</b>for Android</li><li><b>${n("web")}</b>on the web</li>`;
+
+  document.getElementById("desk").innerHTML = apps.map(a =>
+    `<a href="#${a.id}" data-id="${a.id}"><img src="icons/${a.icon}" alt="" width="64" height="64"><span>${esc(a.name)}</span></a>`).join("");
+
+  document.getElementById("list").innerHTML = apps.map(a => `
+    <article class="app" id="${a.id}" data-kinds="${a.platforms.map(p => p.kind).join(" ")}">
+      <div class="stage"><img src="shots/${a.shot}" alt="${esc(a.name)} screenshot" loading="lazy"></div>
+      <div class="body">
+        <div class="head">
+          <img src="icons/${a.icon}" alt="" width="48" height="48">
+          <div><h2>${esc(a.name)}</h2><div class="kinds">${a.platforms.map(p => KINDS[p.kind]).join(" and ")}</div></div>
+        </div>
+        <p>${esc(a.text)}</p>
+        <div class="get">${a.platforms.map(p => `<div class="row">${p.public ? `<span class="label">${label(p)}</span>` : ""}${links(p)}</div>`).join("")}</div>
+      </div>
+    </article>`).join("");
+
+  const filters = [["all", "All", apps.length], ...Object.keys(KINDS).map(k => [k, KINDS[k], n(k)])];
+  const bar = document.getElementById("filters");
+  bar.innerHTML = filters.map(([k, t, c], i) =>
+    `<button type="button" data-k="${k}" aria-pressed="${i === 0}">${t}<small>${c}</small></button>`).join("");
+  bar.addEventListener("click", e => {
+    const btn = e.target.closest("button"); if (!btn) return;
+    bar.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b === btn));
+    document.querySelectorAll(".app").forEach(el => {
+      el.hidden = btn.dataset.k !== "all" && !el.dataset.kinds.split(" ").includes(btn.dataset.k);
+    });
+  });
+
+  document.getElementById("desk").addEventListener("click", e => {
+    const a = e.target.closest("a"); if (!a) return;
+    const el = document.getElementById(a.dataset.id);
+    if (el.hidden) bar.querySelector('[data-k="all"]').click();
+    el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 1400);
+  });
+}
+
+fetch("data.json").then(r => r.ok ? r.json() : Promise.reject())
+  .catch(() => fetch("apps.json").then(r => r.json()).then(d => {
+    d.apps.forEach(a => a.platforms.forEach(p => { p.public = true; p.source = `https://github.com/${d.owner}/${p.repo}`; p.release = p.source + "/releases/latest"; }));
+    return d;
+  }))
+  .then(render);
+</script>
+</body>
+</html>

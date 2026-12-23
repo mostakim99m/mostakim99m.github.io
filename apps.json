@@ -1,0 +1,112 @@
+{
+  "owner": "mostakim99m",
+  "apps": [
+    {
+      "id": "faceguard", "name": "FaceGuard", "icon": "faceguard.png", "shot": "faceguard.webp",
+      "text": "Locks your PC the moment you walk away or a stranger sits down. It learns your face from the webcam and checks it quietly in the background.",
+      "platforms": [{ "kind": "windows", "repo": "FaceGuard" }]
+    },
+    {
+      "id": "rdplocker", "name": "RDP Locker", "icon": "rdplocker.png", "shot": "rdplocker.webp",
+      "text": "A lock screen for Remote Desktop and local sessions that Windows' own lock can't cover. A separate panic password signs the session out at once.",
+      "platforms": [{ "kind": "windows", "repo": "RDP-Locker" }]
+    },
+    {
+      "id": "photoviewer", "name": "Photo Viewer", "icon": "photoviewer.png", "shot": "photoviewer.webp",
+      "text": "Opens photos instantly, with a gallery, quick edits, a slideshow and full photo details. Built with WinUI 3.",
+      "platforms": [{ "kind": "windows", "repo": "Photo-Viewer" }]
+    },
+    {
+      "id": "mboxpro", "name": "MBox Pro", "icon": "mboxpro.png", "shot": "mboxpro.webp",
+      "text": "WhatsApp, Messenger, imo, Telegram, Teams and more in one window. Every account keeps its own sign-in, so you can run several side by side.",
+      "platforms": [{ "kind": "windows", "repo": "MBox-Pro" }]
+    },
+    {
+      "id": "linkpilot", "name": "LinkPilot", "icon": "linkpilot.png", "shot": "linkpilot-android.webp",
+      "text": "Choose which browser opens each link. On Windows it sends links to the browser you already have open; on Android it puts your recent browsers first.",
+      "platforms": [
+        { "kind": "windows", "repo": "LinkPilot" },
+        { "kind": "android", "repo": "LinkPilot-Android" }
+      ]
+    },
+    {
+      "id": "modemhotspot", "name": "Modem Hotspot", "icon": "modemhotspot.png", "shot": "modemhotspot.webp",
+      "text": "Shares your modem or LAN internet as a Wi-Fi hotspot, with a speed limit for each connected device.",
+      "platforms": [{ "kind": "windows", "repo": "Modem-Hotspot" }]
+    },
+    {
+      "id": "lanfailover", "name": "LAN Failover", "icon": "lanfailover.png", "shot": "lanfailover.webp",
+      "text": "Switches to your backup connection when the LAN internet drops, and back again when it returns.",
+      "platforms": [{ "kind": "windows", "repo": "LanFailover" }]
+    },
+    {
+      "id": "runmanager", "name": "Run Manager", "icon": "runmanager.png", "shot": "runmanager.webp",
+      "text": "Every startup item in one list: registry, Startup folders and Task Scheduler. Turn items off or delete them, with a backup kept.",
+      "platforms": [{ "kind": "windows", "repo": "Run-Manager" }]
+    },
+    {
+      "id": "delaystart", "name": "Delay Start", "icon": "delaystart.png", "shot": "delaystart.webp",
+      "text": "Starts the programs you choose a set number of seconds after sign-in, one after another, so the PC is usable sooner.",
+      "platforms": [{ "kind": "windows", "repo": "Delay-Start" }]
+    },
+    {
+      "id": "eyeguardian", "name": "EyeGuardian", "icon": "eyeguardian.png", "shot": "eyeguardian.webp",
+      "text": "Reminds you to rest your eyes with the 20-20-20 rule, using full-screen breaks, an optional strict mode and sound sets.",
+      "platforms": [{ "kind": "windows", "repo": "EyeGuardian" }]
+    },
+    {
+      "id": "hostseditor", "name": "Hosts Editor", "icon": "hostseditor.png", "shot": "hostseditor.webp",
+      "text": "Edit the Windows hosts file in a clear list, turn entries on and off, and let it back up the file before every save.",
+      "platforms": [{ "kind": "windows", "repo": "Hosts-Editor" }]
+    },
+    {
+      "id": "stayout", "name": "StayOut", "icon": "stayout.png", "shot": "stayout.webp",
+      "text": "Locks the whole phone for a set time, blocks apps and websites, sets daily limits and hides Shorts and Reels.",
+      "platforms": [{ "kind": "android", "repo": "StayOut" }]
+    },
+    {
+      "id": "kutir", "name": "Kutir", "icon": "kutir.png", "shot": "kutir.webp",
+      "text": "Turns any website into its own app on your phone, each with a separate login, ad blocking and dark mode.",
+      "platforms": [{ "kind": "android", "repo": "Kutir" }]
+    },
+    {
+      "id": "hibernator", "name": "Hibernator", "icon": "hibernator.png", "shot": "hibernator.webp",
+      "text": "Stops the apps running in the background with one tap to save battery. Works with Accessibility, Shizuku or root.",
+      "platforms": [{ "kind": "android", "repo": "Hibernator" }]
+    },
+    {
+      "id": "easyvolume", "name": "EasyVolume", "icon": "easyvolume.png", "shot": "easyvolume.webp",
+      "text": "Changes the volume from the screen, a widget or a quick-settings tile. Handy when the volume buttons are broken.",
+      "platforms": [{ "kind": "android", "repo": "EasyVolume" }]
+    },
+    {
+      "id": "numberscanner", "name": "Number Scanner", "icon": "numberscanner.png", "shot": "numberscanner-android.webp",
+      "text": "Reads Bangladeshi mobile numbers from paper, a screen or a photo. Copy, call or send money in one tap.",
+      "platforms": [
+        { "kind": "android", "repo": "Number-Scanner-Android" },
+        { "kind": "web", "repo": "Number-Scanner", "url": "https://mostakim99m.github.io/Number-Scanner/" }
+      ]
+    },
+    {
+      "id": "usdt", "name": "USDT Portfolio", "icon": "usdt.png", "shot": "usdt.webp",
+      "text": "Tracks USDT on Ethereum, BNB Chain, Polygon and Tron in one dashboard, with manual balances, charts and a home-screen widget.",
+      "platforms": [
+        { "kind": "android", "repo": "USDT-Portfolio-Android" },
+        { "kind": "web", "repo": "USDT-Portfolio", "url": "https://mostakim99m.github.io/USDT-Portfolio/" }
+      ]
+    },
+    {
+      "id": "calcpro", "name": "CalcPro", "icon": "calcpro.png", "shot": "calcpro.webp",
+      "text": "A soft, tactile calculator with Basic and Scientific modes, a live result as you type, and history.",
+      "platforms": [
+        { "kind": "android", "repo": "CalcPro-Android" },
+        { "kind": "web", "repo": "CalcPro", "url": "https://mostakim99m.github.io/CalcPro/" }
+      ]
+    },
+    {
+      "id": "stakecalculator", "name": "Stake Calculator", "icon": "stakecalculator.png", "shot": "stakecalculator.webp",
+      "text": "Plans odd and even turnover rounds and splits each stake between the two.",
+      "platforms": [{ "kind": "web", "repo": "Stake-Calculator", "url": "https://mostakim99m.github.io/Stake-Calculator/" }]
+    }
+  ]
+}
