@@ -345,22 +345,6 @@
      "source": "https://github.com/mostakim99m/CalcPro"
     }
    ]
-  },
-  {
-   "id": "stakecalculator",
-   "name": "Stake Calculator",
-   "icon": "stakecalculator.png",
-   "shot": "stakecalculator.webp",
-   "text": "Plans odd and even turnover rounds and splits each stake between the two.",
-   "platforms": [
-    {
-     "kind": "web",
-     "repo": "Stake-Calculator",
-     "url": "https://mostakim99m.github.io/Stake-Calculator/",
-     "public": false,
-     "source": "https://github.com/mostakim99m/Stake-Calculator"
-    }
-   ]
   }
  ]
 }
