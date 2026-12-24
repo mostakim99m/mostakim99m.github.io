@@ -156,7 +156,7 @@ footer a { color: #fff; }
   <div class="wrap">
     <div class="top">
       <a class="brand" href="./">Mostakim Alam</a>
-      <nav><a href="#apps">Apps</a><a href="https://github.com/mostakim99m">GitHub</a><button class="theme" id="theme" type="button" aria-label="Switch to dark theme"></button></nav>
+      <nav><a href="#apps">Apps</a><a href="https://github.com/mostakim99m" target="_blank" rel="noopener">GitHub</a><button class="theme" id="theme" type="button" aria-label="Switch to dark theme"></button></nav>
     </div>
     <div class="hero-grid">
       <div>
@@ -178,7 +178,7 @@ footer a { color: #fff; }
 <footer>
   <div class="wrap">
     <span>Made by Mostakim Alam in Bangladesh.</span>
-    <span>Source code and releases on <a href="https://github.com/mostakim99m">GitHub</a>.</span>
+    <span>Source code and releases on <a href="https://github.com/mostakim99m" target="_blank" rel="noopener">GitHub</a>.</span>
   </div>
 </footer>
 
@@ -214,12 +214,12 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;",
 function links(p) {
   if (!p.public) return `<span class="soon">${KINDS[p.kind]} version coming soon</span>`;
   const b = [];
-  if (p.kind === "web") b.push(`<a class="btn main" href="${esc(p.url)}">${ICON.open}Open web app</a>`);
+  if (p.kind === "web") b.push(`<a class="btn main" href="${esc(p.url)}" target="_blank" rel="noopener">${ICON.open}Open web app</a>`);
   if (p.installer) b.push(`<a class="btn main" href="${esc(p.installer)}">${ICON.down}Download installer</a>`);
   if (p.portable) b.push(`<a class="btn" href="${esc(p.portable)}">${ICON.down}Portable zip</a>`);
   if (p.apk) b.push(`<a class="btn main" href="${esc(p.apk)}">${ICON.down}Download APK</a>`);
-  if (!b.length && p.release) b.push(`<a class="btn main" href="${esc(p.release)}">${ICON.down}Download</a>`);
-  b.push(`<a class="btn" href="${esc(p.source)}">${ICON.code}Source</a>`);
+  if (!b.length && p.release) b.push(`<a class="btn main" href="${esc(p.release)}" target="_blank" rel="noopener">${ICON.down}Download</a>`);
+  b.push(`<a class="btn" href="${esc(p.source)}" target="_blank" rel="noopener">${ICON.code}Source</a>`);
   return b.join("");
 }
 
