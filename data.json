@@ -70,10 +70,10 @@
      "repo": "MBox-Pro",
      "public": true,
      "source": "https://github.com/mostakim99m/MBox-Pro",
-     "version": "0.7",
-     "portable": "https://github.com/mostakim99m/MBox-Pro/releases/download/v0.7/MBoxPro-Portable-0.7.zip",
-     "installer": "https://github.com/mostakim99m/MBox-Pro/releases/download/v0.7/MBoxPro-Setup-0.7.exe",
-     "release": "https://github.com/mostakim99m/MBox-Pro/releases/tag/v0.7"
+     "version": "1.6",
+     "portable": "https://github.com/mostakim99m/MBox-Pro/releases/download/v1.6/MBoxPro-Portable-1.6.zip",
+     "installer": "https://github.com/mostakim99m/MBox-Pro/releases/download/v1.6/MBoxPro-Setup-1.6.exe",
+     "release": "https://github.com/mostakim99m/MBox-Pro/releases/tag/v1.6"
     }
    ]
   },
