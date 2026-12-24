@@ -272,7 +272,7 @@ function render(data) {
   });
 }
 
-fetch("data.json").then(r => r.ok ? r.json() : Promise.reject())
+fetch("data.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : Promise.reject())
   .catch(() => fetch("apps.json").then(r => r.json()).then(d => {
     d.apps.forEach(a => a.platforms.forEach(p => { p.public = true; p.source = `https://github.com/${d.owner}/${p.repo}`; p.release = p.source + "/releases/latest"; }));
     return d;
