@@ -117,10 +117,10 @@
      "repo": "Modem-Hotspot",
      "public": true,
      "source": "https://github.com/mostakim99m/Modem-Hotspot",
-     "version": "2.2",
-     "portable": "https://github.com/mostakim99m/Modem-Hotspot/releases/download/v2.2/ModemHotspot-Portable-2.2.zip",
-     "installer": "https://github.com/mostakim99m/Modem-Hotspot/releases/download/v2.2/ModemHotspot-Setup-2.2.exe",
-     "release": "https://github.com/mostakim99m/Modem-Hotspot/releases/tag/v2.2"
+     "version": "2.3",
+     "portable": "https://github.com/mostakim99m/Modem-Hotspot/releases/download/v2.3/ModemHotspot-Portable-2.3.zip",
+     "installer": "https://github.com/mostakim99m/Modem-Hotspot/releases/download/v2.3/ModemHotspot-Setup-2.3.exe",
+     "release": "https://github.com/mostakim99m/Modem-Hotspot/releases/tag/v2.3"
     }
    ]
   },
