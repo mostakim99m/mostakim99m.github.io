@@ -32,10 +32,10 @@
      "repo": "RDP-Locker",
      "public": true,
      "source": "https://github.com/mostakim99m/RDP-Locker",
-     "version": "4.0.2",
-     "portable": "https://github.com/mostakim99m/RDP-Locker/releases/download/v4.0.2/RDPLocker-Portable-4.0.2.zip",
-     "installer": "https://github.com/mostakim99m/RDP-Locker/releases/download/v4.0.2/RDPLocker-Setup-4.0.2.exe",
-     "release": "https://github.com/mostakim99m/RDP-Locker/releases/tag/v4.0.2"
+     "version": "4.1",
+     "portable": "https://github.com/mostakim99m/RDP-Locker/releases/download/v4.1/RDPLocker-Portable-4.1.zip",
+     "installer": "https://github.com/mostakim99m/RDP-Locker/releases/download/v4.1/RDPLocker-Setup-4.1.exe",
+     "release": "https://github.com/mostakim99m/RDP-Locker/releases/tag/v4.1"
     }
    ]
   },
@@ -51,10 +51,10 @@
      "repo": "Photo-Viewer",
      "public": true,
      "source": "https://github.com/mostakim99m/Photo-Viewer",
-     "version": "1.3.0",
-     "portable": "https://github.com/mostakim99m/Photo-Viewer/releases/download/v1.3.0/PhotoViewer-Portable-1.3.0.zip",
-     "installer": "https://github.com/mostakim99m/Photo-Viewer/releases/download/v1.3.0/PhotoViewerSetup-1.3.0.exe",
-     "release": "https://github.com/mostakim99m/Photo-Viewer/releases/tag/v1.3.0"
+     "version": "1.4",
+     "portable": "https://github.com/mostakim99m/Photo-Viewer/releases/download/v1.4/PhotoViewer-Portable-1.4.zip",
+     "installer": "https://github.com/mostakim99m/Photo-Viewer/releases/download/v1.4/PhotoViewerSetup-1.4.exe",
+     "release": "https://github.com/mostakim99m/Photo-Viewer/releases/tag/v1.4"
     }
    ]
   },
@@ -70,10 +70,10 @@
      "repo": "MBox-Pro",
      "public": true,
      "source": "https://github.com/mostakim99m/MBox-Pro",
-     "version": "0.6.6",
-     "portable": "https://github.com/mostakim99m/MBox-Pro/releases/download/v0.6.6/MBoxPro-Portable-0.6.6.zip",
-     "installer": "https://github.com/mostakim99m/MBox-Pro/releases/download/v0.6.6/MBoxPro-Setup-0.6.6.exe",
-     "release": "https://github.com/mostakim99m/MBox-Pro/releases/tag/v0.6.6"
+     "version": "0.7",
+     "portable": "https://github.com/mostakim99m/MBox-Pro/releases/download/v0.7/MBoxPro-Portable-0.7.zip",
+     "installer": "https://github.com/mostakim99m/MBox-Pro/releases/download/v0.7/MBoxPro-Setup-0.7.exe",
+     "release": "https://github.com/mostakim99m/MBox-Pro/releases/tag/v0.7"
     }
    ]
   },
@@ -89,10 +89,10 @@
      "repo": "LinkPilot",
      "public": true,
      "source": "https://github.com/mostakim99m/LinkPilot",
-     "version": "1.0.0",
-     "portable": "https://github.com/mostakim99m/LinkPilot/releases/download/v1.0.0/LinkPilot-Portable-1.0.0.zip",
-     "installer": "https://github.com/mostakim99m/LinkPilot/releases/download/v1.0.0/LinkPilot-Setup-1.0.0.exe",
-     "release": "https://github.com/mostakim99m/LinkPilot/releases/tag/v1.0.0"
+     "version": "1.1",
+     "portable": "https://github.com/mostakim99m/LinkPilot/releases/download/v1.1/LinkPilot-Portable-1.1.zip",
+     "installer": "https://github.com/mostakim99m/LinkPilot/releases/download/v1.1/LinkPilot-Setup-1.1.exe",
+     "release": "https://github.com/mostakim99m/LinkPilot/releases/tag/v1.1"
     },
     {
      "kind": "android",
@@ -117,10 +117,10 @@
      "repo": "Modem-Hotspot",
      "public": true,
      "source": "https://github.com/mostakim99m/Modem-Hotspot",
-     "version": "2.0.2",
-     "portable": "https://github.com/mostakim99m/Modem-Hotspot/releases/download/v2.0.2/ModemHotspot-Portable-2.0.2.zip",
-     "installer": "https://github.com/mostakim99m/Modem-Hotspot/releases/download/v2.0.2/ModemHotspot-Setup-2.0.2.exe",
-     "release": "https://github.com/mostakim99m/Modem-Hotspot/releases/tag/v2.0.2"
+     "version": "2.1",
+     "portable": "https://github.com/mostakim99m/Modem-Hotspot/releases/download/v2.1/ModemHotspot-Portable-2.1.zip",
+     "installer": "https://github.com/mostakim99m/Modem-Hotspot/releases/download/v2.1/ModemHotspot-Setup-2.1.exe",
+     "release": "https://github.com/mostakim99m/Modem-Hotspot/releases/tag/v2.1"
     }
    ]
   },
@@ -136,10 +136,10 @@
      "repo": "LanFailover",
      "public": true,
      "source": "https://github.com/mostakim99m/LanFailover",
-     "version": "1.0.0",
-     "portable": "https://github.com/mostakim99m/LanFailover/releases/download/v1.0.0/LanFailover-Portable-1.0.0.zip",
-     "installer": "https://github.com/mostakim99m/LanFailover/releases/download/v1.0.0/LanFailover-Setup-1.0.0.exe",
-     "release": "https://github.com/mostakim99m/LanFailover/releases/tag/v1.0.0"
+     "version": "1.1",
+     "portable": "https://github.com/mostakim99m/LanFailover/releases/download/v1.1/LanFailover-Portable-1.1.zip",
+     "installer": "https://github.com/mostakim99m/LanFailover/releases/download/v1.1/LanFailover-Setup-1.1.exe",
+     "release": "https://github.com/mostakim99m/LanFailover/releases/tag/v1.1"
     }
    ]
   },
@@ -155,10 +155,10 @@
      "repo": "Run-Manager",
      "public": true,
      "source": "https://github.com/mostakim99m/Run-Manager",
-     "version": "1.0.1",
-     "portable": "https://github.com/mostakim99m/Run-Manager/releases/download/v1.0.1/RunManager-Portable-1.0.1.zip",
-     "installer": "https://github.com/mostakim99m/Run-Manager/releases/download/v1.0.1/RunManager-Setup-1.0.1.exe",
-     "release": "https://github.com/mostakim99m/Run-Manager/releases/tag/v1.0.1"
+     "version": "1.1",
+     "portable": "https://github.com/mostakim99m/Run-Manager/releases/download/v1.1/RunManager-Portable-1.1.zip",
+     "installer": "https://github.com/mostakim99m/Run-Manager/releases/download/v1.1/RunManager-Setup-1.1.exe",
+     "release": "https://github.com/mostakim99m/Run-Manager/releases/tag/v1.1"
     }
    ]
   },
@@ -174,10 +174,10 @@
      "repo": "Delay-Start",
      "public": true,
      "source": "https://github.com/mostakim99m/Delay-Start",
-     "version": "2.2.1",
-     "portable": "https://github.com/mostakim99m/Delay-Start/releases/download/v2.2.1/DelayStart-Portable-2.2.1.zip",
-     "installer": "https://github.com/mostakim99m/Delay-Start/releases/download/v2.2.1/DelayStart-Setup-2.2.1.exe",
-     "release": "https://github.com/mostakim99m/Delay-Start/releases/tag/v2.2.1"
+     "version": "2.3",
+     "portable": "https://github.com/mostakim99m/Delay-Start/releases/download/v2.3/DelayStart-Portable-2.3.zip",
+     "installer": "https://github.com/mostakim99m/Delay-Start/releases/download/v2.3/DelayStart-Setup-2.3.exe",
+     "release": "https://github.com/mostakim99m/Delay-Start/releases/tag/v2.3"
     }
    ]
   },
@@ -193,10 +193,10 @@
      "repo": "EyeGuardian",
      "public": true,
      "source": "https://github.com/mostakim99m/EyeGuardian",
-     "version": "1.2.1",
-     "portable": "https://github.com/mostakim99m/EyeGuardian/releases/download/v1.2.1/EyeGuardian-Portable-1.2.1.zip",
-     "installer": "https://github.com/mostakim99m/EyeGuardian/releases/download/v1.2.1/EyeGuardian-Setup-1.2.1.exe",
-     "release": "https://github.com/mostakim99m/EyeGuardian/releases/tag/v1.2.1"
+     "version": "1.3",
+     "portable": "https://github.com/mostakim99m/EyeGuardian/releases/download/v1.3/EyeGuardian-Portable-1.3.zip",
+     "installer": "https://github.com/mostakim99m/EyeGuardian/releases/download/v1.3/EyeGuardian-Setup-1.3.exe",
+     "release": "https://github.com/mostakim99m/EyeGuardian/releases/tag/v1.3"
     }
    ]
   },
@@ -212,10 +212,10 @@
      "repo": "Hosts-Editor",
      "public": true,
      "source": "https://github.com/mostakim99m/Hosts-Editor",
-     "version": "1.0.0",
-     "portable": "https://github.com/mostakim99m/Hosts-Editor/releases/download/v1.0.0/HostsEditor-Portable-1.0.0.zip",
-     "installer": "https://github.com/mostakim99m/Hosts-Editor/releases/download/v1.0.0/HostsEditor-Setup-1.0.0.exe",
-     "release": "https://github.com/mostakim99m/Hosts-Editor/releases/tag/v1.0.0"
+     "version": "1.1",
+     "portable": "https://github.com/mostakim99m/Hosts-Editor/releases/download/v1.1/HostsEditor-Portable-1.1.zip",
+     "installer": "https://github.com/mostakim99m/Hosts-Editor/releases/download/v1.1/HostsEditor-Setup-1.1.exe",
+     "release": "https://github.com/mostakim99m/Hosts-Editor/releases/tag/v1.1"
     }
    ]
   },
