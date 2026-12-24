@@ -115,8 +115,12 @@
     {
      "kind": "windows",
      "repo": "Modem-Hotspot",
-     "public": false,
-     "source": "https://github.com/mostakim99m/Modem-Hotspot"
+     "public": true,
+     "source": "https://github.com/mostakim99m/Modem-Hotspot",
+     "version": "2.0.2",
+     "portable": "https://github.com/mostakim99m/Modem-Hotspot/releases/download/v2.0.2/ModemHotspot-Portable-2.0.2.zip",
+     "installer": "https://github.com/mostakim99m/Modem-Hotspot/releases/download/v2.0.2/ModemHotspot-Setup-2.0.2.exe",
+     "release": "https://github.com/mostakim99m/Modem-Hotspot/releases/tag/v2.0.2"
     }
    ]
   },
