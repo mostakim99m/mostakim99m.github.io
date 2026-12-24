@@ -7,7 +7,7 @@ The showcase site for my apps: https://mostakim99m.github.io/
 - `apps.json` lists the apps: name, icon, screenshot, a short description and the repos (Windows, Android, web).
 - `tools/build_data.py` turns it into `data.json` with each repo's latest release and download links.
   A repo that is private shows "coming soon" instead of links, so an app appears with links as soon as its repo is made public.
-- The **Update app list** workflow runs that script every 6 hours, on every change to `apps.json`, and on demand (Actions tab, Run workflow).
+- The **Update app list** workflow runs that script every hour, on every change to `apps.json`, and on demand (Actions tab, Run workflow).
 - `index.html` is the whole page; `icons/`, `shots/` and `fonts/` are its pictures and fonts.
 
 ## Adding an app
