@@ -9,6 +9,14 @@
 <meta property="og:description" content="Free apps for Windows, Android and the web.">
 <meta name="theme-color" content="#0B3B2C">
 <link rel="icon" href="icons/kutir.png">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem("theme"); } catch (e) {}
+  if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  document.documentElement.dataset.theme = t;
+})();
+</script>
 <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face { font-family: "Bricolage Grotesque"; src: url(fonts/bricolage.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
@@ -25,8 +33,28 @@
   --green: #006A4E;
   --mint: #A8E6C9;
   --stage: #E6ECE9;
+  --card: #FFFFFF;
+  --text-2: #2E3E37;
+  --bar: rgba(245,247,246,.92);
+  --btn-hover: #00573F;
+  color-scheme: light;
   --display: "Bricolage Grotesque", system-ui, sans-serif;
   --body: "IBM Plex Sans", system-ui, sans-serif;
+}
+html[data-theme="dark"] {
+  --paper: #0A1612;
+  --ink: #E4EEE9;
+  --muted: #93A89F;
+  --line: #22362E;
+  --desk: #071F17;
+  --desk-2: #0E2E23;
+  --green: #13805E;
+  --stage: #12241D;
+  --card: #0F1D18;
+  --text-2: #C3D3CB;
+  --bar: rgba(10,22,18,.9);
+  --btn-hover: #17936D;
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -46,6 +74,13 @@ a { color: inherit; }
 .top nav { display: flex; gap: 22px; font-size: 15px; }
 .top nav a { text-decoration: none; color: #BFD8CC; }
 .top nav a:hover { color: #fff; }
+.theme {
+  display: inline-grid; place-items: center; width: 38px; height: 38px; margin: -9px 0 -9px 4px;
+  border-radius: 999px; border: 1px solid rgba(255,255,255,.18); background: transparent; color: #BFD8CC; cursor: pointer;
+}
+.theme:hover { color: #fff; border-color: rgba(255,255,255,.4); }
+.theme svg { width: 18px; height: 18px; }
+.top nav { align-items: center; }
 .hero-grid { display: grid; grid-template-columns: 5fr 6fr; gap: 56px; align-items: center; }
 h1 {
   font: 800 clamp(44px, 6.4vw, 84px)/0.95 var(--display);
@@ -65,18 +100,18 @@ h1 {
 .desk span { font-size: 12.5px; line-height: 1.2; color: #D5E7DE; text-align: center; }
 
 /* Filter */
-.bar { position: sticky; top: 0; z-index: 5; background: rgba(245,247,246,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.bar { position: sticky; top: 0; z-index: 5; background: var(--bar); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .bar .wrap { display: flex; align-items: center; gap: 8px; padding: 12px 0; overflow-x: auto; }
 .bar button {
   font: 500 15px/1 var(--body); color: var(--ink); background: transparent; cursor: pointer;
   border: 1px solid var(--line); border-radius: 999px; padding: 10px 16px; white-space: nowrap;
 }
-.bar button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.bar button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .bar button small { color: inherit; opacity: .6; margin-left: 4px; font-size: 13px; }
 
 /* Catalogue */
 .list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; padding: 40px 0 72px; }
-.app { background: #fff; border: 1px solid var(--line); border-radius: 22px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 90px; }
+.app { background: var(--card); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 90px; }
 .app.flash { box-shadow: 0 0 0 3px var(--green); transition: box-shadow .3s; }
 .stage { aspect-ratio: 16 / 10; background: var(--stage); padding: 22px; overflow: hidden; }
 .stage img { display: block; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 10px 18px rgba(16,33,27,.22)); }
@@ -85,7 +120,7 @@ h1 {
 .head img { width: 48px; height: 48px; border-radius: 12px; }
 h2 { font: 700 26px/1.1 var(--display); letter-spacing: -0.02em; margin: 0; }
 .kinds { color: var(--muted); font-size: 14px; margin-top: 3px; }
-.body p { margin: 0; color: #2E3E37; max-width: 38em; }
+.body p { margin: 0; color: var(--text-2); max-width: 38em; }
 .get { margin-top: auto; display: flex; flex-direction: column; gap: 10px; border-top: 1px solid var(--line); padding-top: 16px; }
 .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .row .label { width: 100%; font-size: 13.5px; color: var(--muted); }
@@ -95,7 +130,7 @@ h2 { font: 700 26px/1.1 var(--display); letter-spacing: -0.02em; margin: 0; }
 }
 .btn:hover { border-color: var(--ink); }
 .btn.main { background: var(--green); border-color: var(--green); color: #fff; }
-.btn.main:hover { background: #00573F; }
+.btn.main:hover { background: var(--btn-hover); border-color: var(--btn-hover); }
 .btn svg { width: 16px; height: 16px; flex: none; }
 .soon { font-size: 14px; color: var(--muted); }
 
@@ -121,7 +156,7 @@ footer a { color: #fff; }
   <div class="wrap">
     <div class="top">
       <a class="brand" href="./">Mostakim Alam</a>
-      <nav><a href="#apps">Apps</a><a href="https://github.com/mostakim99m">GitHub</a></nav>
+      <nav><a href="#apps">Apps</a><a href="https://github.com/mostakim99m">GitHub</a><button class="theme" id="theme" type="button" aria-label="Switch to dark theme"></button></nav>
     </div>
     <div class="hero-grid">
       <div>
@@ -154,6 +189,26 @@ const ICON = {
   open: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
   code: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg>',
 };
+const SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>';
+const MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
+const themeBtn = document.getElementById("theme");
+function showTheme() {
+  const dark = document.documentElement.dataset.theme === "dark";
+  themeBtn.innerHTML = dark ? SUN : MOON;
+  themeBtn.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
+  themeBtn.title = dark ? "Light theme" : "Dark theme";
+}
+themeBtn.addEventListener("click", () => {
+  const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = t;
+  try { localStorage.setItem("theme", t); } catch (e) {}
+  showTheme();
+});
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", e => {
+  let saved = null; try { saved = localStorage.getItem("theme"); } catch (_) {}
+  if (!saved) { document.documentElement.dataset.theme = e.matches ? "dark" : "light"; showTheme(); }
+});
+showTheme();
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 function links(p) {
