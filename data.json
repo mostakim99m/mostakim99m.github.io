@@ -51,10 +51,10 @@
      "repo": "Photo-Viewer",
      "public": true,
      "source": "https://github.com/mostakim99m/Photo-Viewer",
-     "version": "2.0",
-     "portable": "https://github.com/mostakim99m/Photo-Viewer/releases/download/v2.0/PhotoViewer-Portable-2.0.zip",
-     "installer": "https://github.com/mostakim99m/Photo-Viewer/releases/download/v2.0/PhotoViewerSetup-2.0.exe",
-     "release": "https://github.com/mostakim99m/Photo-Viewer/releases/tag/v2.0"
+     "version": "2.1",
+     "portable": "https://github.com/mostakim99m/Photo-Viewer/releases/download/v2.1/PhotoViewer-Portable-2.1.zip",
+     "installer": "https://github.com/mostakim99m/Photo-Viewer/releases/download/v2.1/PhotoViewerSetup-2.1.exe",
+     "release": "https://github.com/mostakim99m/Photo-Viewer/releases/tag/v2.1"
     }
    ]
   },
