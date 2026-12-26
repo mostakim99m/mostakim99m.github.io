@@ -125,6 +125,37 @@
    ]
   },
   {
+   "id": "twinclip",
+   "name": "TwinClip",
+   "icon": "twinclip.png",
+   "shot": "twinclip.webp",
+   "text": "Copies text between your Android phone and Windows PC, directly on the same Wi-Fi or over the internet when away.",
+   "platforms": [
+    {
+     "kind": "windows",
+     "repo": "TwinClip",
+     "public": true,
+     "source": "https://github.com/mostakim99m/TwinClip",
+     "version": "2.2",
+     "apk": "https://github.com/mostakim99m/TwinClip/releases/download/v2.2/TwinClip-2.2.apk",
+     "portable": "https://github.com/mostakim99m/TwinClip/releases/download/v2.2/TwinClip-Portable-2.2.zip",
+     "installer": "https://github.com/mostakim99m/TwinClip/releases/download/v2.2/TwinClip-Setup-2.2.exe",
+     "release": "https://github.com/mostakim99m/TwinClip/releases/tag/v2.2"
+    },
+    {
+     "kind": "android",
+     "repo": "TwinClip",
+     "public": true,
+     "source": "https://github.com/mostakim99m/TwinClip",
+     "version": "2.2",
+     "apk": "https://github.com/mostakim99m/TwinClip/releases/download/v2.2/TwinClip-2.2.apk",
+     "portable": "https://github.com/mostakim99m/TwinClip/releases/download/v2.2/TwinClip-Portable-2.2.zip",
+     "installer": "https://github.com/mostakim99m/TwinClip/releases/download/v2.2/TwinClip-Setup-2.2.exe",
+     "release": "https://github.com/mostakim99m/TwinClip/releases/tag/v2.2"
+    }
+   ]
+  },
+  {
    "id": "lanfailover",
    "name": "LAN Failover",
    "icon": "lanfailover.png",

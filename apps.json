@@ -84,6 +84,23 @@
       ]
     },
     {
+      "id": "twinclip",
+      "name": "TwinClip",
+      "icon": "twinclip.png",
+      "shot": "twinclip.webp",
+      "text": "Copies text between your Android phone and Windows PC, directly on the same Wi-Fi or over the internet when away.",
+      "platforms": [
+        {
+          "kind": "windows",
+          "repo": "TwinClip"
+        },
+        {
+          "kind": "android",
+          "repo": "TwinClip"
+        }
+      ]
+    },
+    {
       "id": "lanfailover",
       "name": "LAN Failover",
       "icon": "lanfailover.png",
