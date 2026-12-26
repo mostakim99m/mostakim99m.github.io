@@ -101,6 +101,23 @@
       ]
     },
     {
+      "id": "pocketdesk",
+      "name": "PocketDesk",
+      "icon": "pocketdesk.png",
+      "shot": "pocketdesk.webp",
+      "text": "Controls your Windows PC from your Android phone: live screen, touch and keyboard, at home and anywhere with Tailscale.",
+      "platforms": [
+        {
+          "kind": "windows",
+          "repo": "PocketDesk"
+        },
+        {
+          "kind": "android",
+          "repo": "PocketDesk"
+        }
+      ]
+    },
+    {
       "id": "lanfailover",
       "name": "LAN Failover",
       "icon": "lanfailover.png",
