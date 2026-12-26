@@ -156,6 +156,37 @@
    ]
   },
   {
+   "id": "pocketdesk",
+   "name": "PocketDesk",
+   "icon": "pocketdesk.png",
+   "shot": "pocketdesk.webp",
+   "text": "Controls your Windows PC from your Android phone: live screen, touch and keyboard, at home and anywhere with Tailscale.",
+   "platforms": [
+    {
+     "kind": "windows",
+     "repo": "PocketDesk",
+     "public": true,
+     "source": "https://github.com/mostakim99m/PocketDesk",
+     "version": "1.0",
+     "apk": "https://github.com/mostakim99m/PocketDesk/releases/download/v1.0/PocketDesk-1.0.apk",
+     "portable": "https://github.com/mostakim99m/PocketDesk/releases/download/v1.0/PocketDesk-Portable-1.0.zip",
+     "installer": "https://github.com/mostakim99m/PocketDesk/releases/download/v1.0/PocketDesk-Setup-1.0.exe",
+     "release": "https://github.com/mostakim99m/PocketDesk/releases/tag/v1.0"
+    },
+    {
+     "kind": "android",
+     "repo": "PocketDesk",
+     "public": true,
+     "source": "https://github.com/mostakim99m/PocketDesk",
+     "version": "1.0",
+     "apk": "https://github.com/mostakim99m/PocketDesk/releases/download/v1.0/PocketDesk-1.0.apk",
+     "portable": "https://github.com/mostakim99m/PocketDesk/releases/download/v1.0/PocketDesk-Portable-1.0.zip",
+     "installer": "https://github.com/mostakim99m/PocketDesk/releases/download/v1.0/PocketDesk-Setup-1.0.exe",
+     "release": "https://github.com/mostakim99m/PocketDesk/releases/tag/v1.0"
+    }
+   ]
+  },
+  {
    "id": "lanfailover",
    "name": "LAN Failover",
    "icon": "lanfailover.png",
