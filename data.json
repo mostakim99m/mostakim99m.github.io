@@ -136,22 +136,22 @@
      "repo": "TwinClip",
      "public": true,
      "source": "https://github.com/mostakim99m/TwinClip",
-     "version": "2.5",
-     "apk": "https://github.com/mostakim99m/TwinClip/releases/download/v2.5/TwinClip-2.5.apk",
-     "portable": "https://github.com/mostakim99m/TwinClip/releases/download/v2.5/TwinClip-Portable-2.5.zip",
-     "installer": "https://github.com/mostakim99m/TwinClip/releases/download/v2.5/TwinClip-Setup-2.5.exe",
-     "release": "https://github.com/mostakim99m/TwinClip/releases/tag/v2.5"
+     "version": "2.9",
+     "apk": "https://github.com/mostakim99m/TwinClip/releases/download/v2.9/TwinClip-2.9.apk",
+     "portable": "https://github.com/mostakim99m/TwinClip/releases/download/v2.9/TwinClip-Portable-2.9.zip",
+     "installer": "https://github.com/mostakim99m/TwinClip/releases/download/v2.9/TwinClip-Setup-2.9.exe",
+     "release": "https://github.com/mostakim99m/TwinClip/releases/tag/v2.9"
     },
     {
      "kind": "android",
      "repo": "TwinClip",
      "public": true,
      "source": "https://github.com/mostakim99m/TwinClip",
-     "version": "2.5",
-     "apk": "https://github.com/mostakim99m/TwinClip/releases/download/v2.5/TwinClip-2.5.apk",
-     "portable": "https://github.com/mostakim99m/TwinClip/releases/download/v2.5/TwinClip-Portable-2.5.zip",
-     "installer": "https://github.com/mostakim99m/TwinClip/releases/download/v2.5/TwinClip-Setup-2.5.exe",
-     "release": "https://github.com/mostakim99m/TwinClip/releases/tag/v2.5"
+     "version": "2.9",
+     "apk": "https://github.com/mostakim99m/TwinClip/releases/download/v2.9/TwinClip-2.9.apk",
+     "portable": "https://github.com/mostakim99m/TwinClip/releases/download/v2.9/TwinClip-Portable-2.9.zip",
+     "installer": "https://github.com/mostakim99m/TwinClip/releases/download/v2.9/TwinClip-Setup-2.9.exe",
+     "release": "https://github.com/mostakim99m/TwinClip/releases/tag/v2.9"
     }
    ]
   },
