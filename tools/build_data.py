@@ -45,8 +45,10 @@ def main():
             p["version"] = rel["tag_name"].lstrip("v")
             for a in rel.get("assets", []):
                 name, url = a["name"], a["browser_download_url"]
-                if name.endswith(".apk"):
-                    p["apk"] = url
+                # an app for both systems has one release with both files: each row gets only its own
+                if p["kind"] == "android":
+                    if name.endswith(".apk"):
+                        p["apk"] = url
                 elif name.endswith(".exe"):
                     p["installer"] = url
                 elif name.endswith(".zip") and "Portable" in name:
