@@ -136,19 +136,19 @@
      "repo": "TwinClip",
      "public": true,
      "source": "https://github.com/mostakim99m/TwinClip",
-     "version": "3.0",
-     "portable": "https://github.com/mostakim99m/TwinClip/releases/download/v3.0/TwinClip-Portable-3.0.zip",
-     "installer": "https://github.com/mostakim99m/TwinClip/releases/download/v3.0/TwinClip-Setup-3.0.exe",
-     "release": "https://github.com/mostakim99m/TwinClip/releases/tag/v3.0"
+     "version": "3.1",
+     "portable": "https://github.com/mostakim99m/TwinClip/releases/download/v3.1/TwinClip-Portable-3.1.zip",
+     "installer": "https://github.com/mostakim99m/TwinClip/releases/download/v3.1/TwinClip-Setup-3.1.exe",
+     "release": "https://github.com/mostakim99m/TwinClip/releases/tag/v3.1"
     },
     {
      "kind": "android",
      "repo": "TwinClip",
      "public": true,
      "source": "https://github.com/mostakim99m/TwinClip",
-     "version": "3.0",
-     "apk": "https://github.com/mostakim99m/TwinClip/releases/download/v3.0/TwinClip-3.0.apk",
-     "release": "https://github.com/mostakim99m/TwinClip/releases/tag/v3.0"
+     "version": "3.1",
+     "apk": "https://github.com/mostakim99m/TwinClip/releases/download/v3.1/TwinClip-3.1.apk",
+     "release": "https://github.com/mostakim99m/TwinClip/releases/tag/v3.1"
     }
    ]
   },
@@ -164,19 +164,19 @@
      "repo": "PocketDesk",
      "public": true,
      "source": "https://github.com/mostakim99m/PocketDesk",
-     "version": "3.5",
-     "portable": "https://github.com/mostakim99m/PocketDesk/releases/download/v3.5/PocketDesk-Portable-3.5.zip",
-     "installer": "https://github.com/mostakim99m/PocketDesk/releases/download/v3.5/PocketDesk-Setup-3.5.exe",
-     "release": "https://github.com/mostakim99m/PocketDesk/releases/tag/v3.5"
+     "version": "3.7",
+     "portable": "https://github.com/mostakim99m/PocketDesk/releases/download/v3.7/PocketDesk-Portable-3.7.zip",
+     "installer": "https://github.com/mostakim99m/PocketDesk/releases/download/v3.7/PocketDesk-Setup-3.7.exe",
+     "release": "https://github.com/mostakim99m/PocketDesk/releases/tag/v3.7"
     },
     {
      "kind": "android",
      "repo": "PocketDesk",
      "public": true,
      "source": "https://github.com/mostakim99m/PocketDesk",
-     "version": "3.5",
-     "apk": "https://github.com/mostakim99m/PocketDesk/releases/download/v3.5/PocketDesk-3.5.apk",
-     "release": "https://github.com/mostakim99m/PocketDesk/releases/tag/v3.5"
+     "version": "3.7",
+     "apk": "https://github.com/mostakim99m/PocketDesk/releases/download/v3.7/PocketDesk-3.7.apk",
+     "release": "https://github.com/mostakim99m/PocketDesk/releases/tag/v3.7"
     }
    ]
   },
