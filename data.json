@@ -341,9 +341,9 @@
      "repo": "UpdateChecker",
      "public": true,
      "source": "https://github.com/mostakim99m/UpdateChecker",
-     "version": "1.10",
-     "apk": "https://github.com/mostakim99m/UpdateChecker/releases/download/v1.10/UpdateChecker-1.10.apk",
-     "release": "https://github.com/mostakim99m/UpdateChecker/releases/tag/v1.10"
+     "version": "2.0",
+     "apk": "https://github.com/mostakim99m/UpdateChecker/releases/download/v2.0/UpdateChecker-2.0.apk",
+     "release": "https://github.com/mostakim99m/UpdateChecker/releases/tag/v2.0"
     }
    ]
   },
