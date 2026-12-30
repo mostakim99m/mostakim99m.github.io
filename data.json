@@ -348,6 +348,24 @@
    ]
   },
   {
+   "id": "apkinstaller",
+   "name": "APK Installer",
+   "icon": "apkinstaller.png",
+   "shot": "apkinstaller.webp",
+   "text": "Installs APK, XAPK, APKM and APKS files in one tap, picking the right parts for your phone.",
+   "platforms": [
+    {
+     "kind": "android",
+     "repo": "APKInstaller",
+     "public": true,
+     "source": "https://github.com/mostakim99m/APKInstaller",
+     "version": "1.9",
+     "apk": "https://github.com/mostakim99m/APKInstaller/releases/download/v1.9/APKInstaller-1.9.apk",
+     "release": "https://github.com/mostakim99m/APKInstaller/releases/tag/v1.9"
+    }
+   ]
+  },
+  {
    "id": "easyvolume",
    "name": "EasyVolume",
    "icon": "easyvolume.png",
