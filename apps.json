@@ -235,6 +235,19 @@
       ]
     },
     {
+      "id": "apkinstaller",
+      "name": "APK Installer",
+      "icon": "apkinstaller.png",
+      "shot": "apkinstaller.webp",
+      "text": "Installs APK, XAPK, APKM and APKS files in one tap, picking the right parts for your phone.",
+      "platforms": [
+        {
+          "kind": "android",
+          "repo": "APKInstaller"
+        }
+      ]
+    },
+    {
       "id": "easyvolume",
       "name": "EasyVolume",
       "icon": "easyvolume.png",
