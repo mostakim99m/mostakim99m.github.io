@@ -13,10 +13,10 @@
      "repo": "FaceGuard",
      "public": true,
      "source": "https://github.com/mostakim99m/FaceGuard",
-     "version": "4.2",
-     "portable": "https://github.com/mostakim99m/FaceGuard/releases/download/v4.2/FaceGuard-Portable-4.2.zip",
-     "installer": "https://github.com/mostakim99m/FaceGuard/releases/download/v4.2/FaceGuard-Setup-4.2.exe",
-     "release": "https://github.com/mostakim99m/FaceGuard/releases/tag/v4.2"
+     "version": "4.3",
+     "portable": "https://github.com/mostakim99m/FaceGuard/releases/download/v4.3/FaceGuard-Portable-4.3.zip",
+     "installer": "https://github.com/mostakim99m/FaceGuard/releases/download/v4.3/FaceGuard-Setup-4.3.exe",
+     "release": "https://github.com/mostakim99m/FaceGuard/releases/tag/v4.3"
     }
    ]
   },
@@ -32,10 +32,10 @@
      "repo": "RDP-Locker",
      "public": true,
      "source": "https://github.com/mostakim99m/RDP-Locker",
-     "version": "4.2",
-     "portable": "https://github.com/mostakim99m/RDP-Locker/releases/download/v4.2/RDPLocker-Portable-4.2.zip",
-     "installer": "https://github.com/mostakim99m/RDP-Locker/releases/download/v4.2/RDPLocker-Setup-4.2.exe",
-     "release": "https://github.com/mostakim99m/RDP-Locker/releases/tag/v4.2"
+     "version": "4.3",
+     "portable": "https://github.com/mostakim99m/RDP-Locker/releases/download/v4.3/RDPLocker-Portable-4.3.zip",
+     "installer": "https://github.com/mostakim99m/RDP-Locker/releases/download/v4.3/RDPLocker-Setup-4.3.exe",
+     "release": "https://github.com/mostakim99m/RDP-Locker/releases/tag/v4.3"
     }
    ]
   },
@@ -70,10 +70,10 @@
      "repo": "MBox-Pro",
      "public": true,
      "source": "https://github.com/mostakim99m/MBox-Pro",
-     "version": "1.7",
-     "portable": "https://github.com/mostakim99m/MBox-Pro/releases/download/v1.7/MBoxPro-Portable-1.7.zip",
-     "installer": "https://github.com/mostakim99m/MBox-Pro/releases/download/v1.7/MBoxPro-Setup-1.7.exe",
-     "release": "https://github.com/mostakim99m/MBox-Pro/releases/tag/v1.7"
+     "version": "1.8",
+     "portable": "https://github.com/mostakim99m/MBox-Pro/releases/download/v1.8/MBoxPro-Portable-1.8.zip",
+     "installer": "https://github.com/mostakim99m/MBox-Pro/releases/download/v1.8/MBoxPro-Setup-1.8.exe",
+     "release": "https://github.com/mostakim99m/MBox-Pro/releases/tag/v1.8"
     }
    ]
   },
@@ -89,10 +89,10 @@
      "repo": "LinkPilot",
      "public": true,
      "source": "https://github.com/mostakim99m/LinkPilot",
-     "version": "1.2",
-     "portable": "https://github.com/mostakim99m/LinkPilot/releases/download/v1.2/LinkPilot-Portable-1.2.zip",
-     "installer": "https://github.com/mostakim99m/LinkPilot/releases/download/v1.2/LinkPilot-Setup-1.2.exe",
-     "release": "https://github.com/mostakim99m/LinkPilot/releases/tag/v1.2"
+     "version": "1.3",
+     "portable": "https://github.com/mostakim99m/LinkPilot/releases/download/v1.3/LinkPilot-Portable-1.3.zip",
+     "installer": "https://github.com/mostakim99m/LinkPilot/releases/download/v1.3/LinkPilot-Setup-1.3.exe",
+     "release": "https://github.com/mostakim99m/LinkPilot/releases/tag/v1.3"
     },
     {
      "kind": "android",
@@ -211,10 +211,10 @@
      "repo": "Run-Manager",
      "public": true,
      "source": "https://github.com/mostakim99m/Run-Manager",
-     "version": "1.2",
-     "portable": "https://github.com/mostakim99m/Run-Manager/releases/download/v1.2/RunManager-Portable-1.2.zip",
-     "installer": "https://github.com/mostakim99m/Run-Manager/releases/download/v1.2/RunManager-Setup-1.2.exe",
-     "release": "https://github.com/mostakim99m/Run-Manager/releases/tag/v1.2"
+     "version": "1.3",
+     "portable": "https://github.com/mostakim99m/Run-Manager/releases/download/v1.3/RunManager-Portable-1.3.zip",
+     "installer": "https://github.com/mostakim99m/Run-Manager/releases/download/v1.3/RunManager-Setup-1.3.exe",
+     "release": "https://github.com/mostakim99m/Run-Manager/releases/tag/v1.3"
     }
    ]
   },
@@ -230,10 +230,10 @@
      "repo": "Delay-Start",
      "public": true,
      "source": "https://github.com/mostakim99m/Delay-Start",
-     "version": "2.4",
-     "portable": "https://github.com/mostakim99m/Delay-Start/releases/download/v2.4/DelayStart-Portable-2.4.zip",
-     "installer": "https://github.com/mostakim99m/Delay-Start/releases/download/v2.4/DelayStart-Setup-2.4.exe",
-     "release": "https://github.com/mostakim99m/Delay-Start/releases/tag/v2.4"
+     "version": "2.5",
+     "portable": "https://github.com/mostakim99m/Delay-Start/releases/download/v2.5/DelayStart-Portable-2.5.zip",
+     "installer": "https://github.com/mostakim99m/Delay-Start/releases/download/v2.5/DelayStart-Setup-2.5.exe",
+     "release": "https://github.com/mostakim99m/Delay-Start/releases/tag/v2.5"
     }
    ]
   },
@@ -249,10 +249,10 @@
      "repo": "EyeGuardian",
      "public": true,
      "source": "https://github.com/mostakim99m/EyeGuardian",
-     "version": "1.4",
-     "portable": "https://github.com/mostakim99m/EyeGuardian/releases/download/v1.4/EyeGuardian-Portable-1.4.zip",
-     "installer": "https://github.com/mostakim99m/EyeGuardian/releases/download/v1.4/EyeGuardian-Setup-1.4.exe",
-     "release": "https://github.com/mostakim99m/EyeGuardian/releases/tag/v1.4"
+     "version": "1.5",
+     "portable": "https://github.com/mostakim99m/EyeGuardian/releases/download/v1.5/EyeGuardian-Portable-1.5.zip",
+     "installer": "https://github.com/mostakim99m/EyeGuardian/releases/download/v1.5/EyeGuardian-Setup-1.5.exe",
+     "release": "https://github.com/mostakim99m/EyeGuardian/releases/tag/v1.5"
     }
    ]
   },
