@@ -222,6 +222,19 @@
       ]
     },
     {
+      "id": "updatechecker",
+      "name": "Update Checker",
+      "icon": "updatechecker.png",
+      "shot": "updatechecker.webp",
+      "text": "Checks every app on your phone for a newer version in one tap, then opens the store or the download page.",
+      "platforms": [
+        {
+          "kind": "android",
+          "repo": "UpdateChecker"
+        }
+      ]
+    },
+    {
       "id": "easyvolume",
       "name": "EasyVolume",
       "icon": "easyvolume.png",
