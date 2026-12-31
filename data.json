@@ -164,19 +164,19 @@
      "repo": "PocketDesk",
      "public": true,
      "source": "https://github.com/mostakim99m/PocketDesk",
-     "version": "4.9",
-     "portable": "https://github.com/mostakim99m/PocketDesk/releases/download/v4.9/PocketDesk-Portable-4.9.zip",
-     "installer": "https://github.com/mostakim99m/PocketDesk/releases/download/v4.9/PocketDesk-Setup-4.9.exe",
-     "release": "https://github.com/mostakim99m/PocketDesk/releases/tag/v4.9"
+     "version": "5.0",
+     "portable": "https://github.com/mostakim99m/PocketDesk/releases/download/v5.0/PocketDesk-Portable-5.0.zip",
+     "installer": "https://github.com/mostakim99m/PocketDesk/releases/download/v5.0/PocketDesk-Setup-5.0.exe",
+     "release": "https://github.com/mostakim99m/PocketDesk/releases/tag/v5.0"
     },
     {
      "kind": "android",
      "repo": "PocketDesk",
      "public": true,
      "source": "https://github.com/mostakim99m/PocketDesk",
-     "version": "4.9",
-     "apk": "https://github.com/mostakim99m/PocketDesk/releases/download/v4.9/PocketDesk-4.9.apk",
-     "release": "https://github.com/mostakim99m/PocketDesk/releases/tag/v4.9"
+     "version": "5.0",
+     "apk": "https://github.com/mostakim99m/PocketDesk/releases/download/v5.0/PocketDesk-5.0.apk",
+     "release": "https://github.com/mostakim99m/PocketDesk/releases/tag/v5.0"
     }
    ]
   },
