@@ -359,9 +359,9 @@
      "repo": "APKInstaller",
      "public": true,
      "source": "https://github.com/mostakim99m/APKInstaller",
-     "version": "1.9",
-     "apk": "https://github.com/mostakim99m/APKInstaller/releases/download/v1.9/APKInstaller-1.9.apk",
-     "release": "https://github.com/mostakim99m/APKInstaller/releases/tag/v1.9"
+     "version": "2.0",
+     "apk": "https://github.com/mostakim99m/APKInstaller/releases/download/v2.0/APKInstaller-2.0.apk",
+     "release": "https://github.com/mostakim99m/APKInstaller/releases/tag/v2.0"
     }
    ]
   },
